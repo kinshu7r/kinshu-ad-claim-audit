@@ -21,3 +21,27 @@ Provide all ad claim strings in spoken and on-screen copy. Approvals map exact w
 ## Use in Claude
 
 Upload the matching ZIP as a custom skill, then enable it. Use the prompt in SKILL.md.
+
+## Example result
+
+Run `python3 scripts/run.py example.json` from the repository root. The included sample produces this output.
+
+```json
+{
+  "claims": [
+    {
+      "claim": "Fragrance   free",
+      "evidence": "Approved product label v2",
+      "needs_review": false
+    },
+    {
+      "claim": "Works overnight",
+      "evidence": null,
+      "needs_review": true
+    }
+  ],
+  "review_count": 1
+}
+```
+
+[Report a problem or propose a change](CONTRIBUTING.md)
